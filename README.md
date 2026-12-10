@@ -605,6 +605,15 @@ function createMemStripper() {
 
 ---
 
-## License
+## 许可 · License
 
-文档和代码片段以 MIT 发布。
+© 2026 wave2234。本仓库的文档与代码以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 发布，全文见 [LICENSE](LICENSE)：
+
+- **转载、二改请标明出处**：写明作者 wave2234，并附上本仓库链接 https://github.com/wave2234/memory-palace-gateway
+- **禁止商用**：不得售卖，不得用于收费课程、付费社群或付费产品
+- **相同方式共享**：二改后的作品也要用同样的协议发布
+- **禁止私自搬运到墙内**
+
+2026-12-10 之前发布的版本以 MIT 发布。
+
+Licensed under CC BY-NC-SA 4.0: attribution required, non-commercial use only, share alike. Versions published before 2026-12-10 were released under MIT.
